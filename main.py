@@ -1,8 +1,10 @@
 """Entry point of Python Games Hub."""
 
+from gui.main_window import MainWindow
+
 
 def main():
-    print("Python Games Hub: setup OK. The interface arrives in Phase 5.")
+    MainWindow().mainloop()
 
 
 if __name__ == "__main__":

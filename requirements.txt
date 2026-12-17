@@ -1,3 +1,32 @@
-pandas
-numpy
-matplotlib
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# Personal player data
+data/player.json
+data/scores.csv
+data/*.bak
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Local operating system files
+.DS_Store
+Thumbs.db

@@ -7,3 +7,4 @@ data/player.json
 data/scores.csv
 *.log
 phase*.ps1
+data/*.bak
